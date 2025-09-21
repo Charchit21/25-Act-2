@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>Time Greeting</title>
+    </head>
+    <body>
+        <p> Time based greeting :</p>
+        <p id="time"></p>
+        <p id="greet"></p>
+        <script>
+            var Time = new Date().getHours();
+            var greeting;
+            if (Time < 10) {
+                greeting = "Good morning";
+            }
+            else if (Time <20) {
+                greeting = " Good day" ;
+            }
+            else {
+                greeting = "Good evening" ;
+            }
+            document.getElementById("time").innerHTML = "Current Time : " + Time + " hrs" ;
+            document.getElementById("greet").innerHTML = greeting ;
+
+        </script>
+    </body>
+</html>
